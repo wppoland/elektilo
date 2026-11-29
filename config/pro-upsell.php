@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 29,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Everything below ships in version 1.0.0.',
-        'pl' => 'Wszystko poniżej jest dostępne w wersji 1.0.0.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Multiple quizzes', 'desc' => 'Create as many quizzes as you need under Elektilo > Quizzes. Each one has its own shortcode [elektilo_quiz id="..."] and an Elektilo quiz block. The free [elektilo] quiz keeps working next to them.'],
