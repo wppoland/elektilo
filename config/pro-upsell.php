@@ -20,7 +20,7 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Multiple quizzes', 'desc' => 'Create as many quizzes as you need under Elektilo > Quizzes. Each one has its own shortcode [elektilo_quiz id="..."] and an Elektilo quiz block. The free [elektilo] quiz keeps working next to them.'],
-            'pl' => ['title' => 'Wiele quizów', 'desc' => 'Dowolna liczba quizów w menu "Elektilo" > "Quizzes". Każdy ma własny shortcode [elektilo_quiz id="..."] i blok "Elektilo quiz". Darmowy quiz [elektilo] działa dalej obok nich.'],
+            'pl' => ['title' => 'Wiele quizów', 'desc' => 'Dowolna liczba quizów w menu "Elektilo" > "Quizy". Każdy ma własny shortcode [elektilo_quiz id="..."] i blok "Quiz Elektilo". Darmowy quiz [elektilo] działa dalej obok nich.'],
         ],
         [
             'en' => ['title' => 'Multiple-choice questions', 'desc' => 'For every question you choose whether the shopper picks one answer or several.'],
@@ -40,7 +40,7 @@ return [
         ],
         [
             'en' => ['title' => 'Leads in your own database', 'desc' => 'An Elektilo > Leads screen with a quiz filter, CSV export, a link to the customer account, and WordPress personal data export and erasure. Nothing is sent to any outside service.'],
-            'pl' => ['title' => 'Leady w Twojej bazie', 'desc' => 'Ekran "Elektilo" > "Leads" z filtrem quizu, eksportem CSV, powiązaniem z kontem klienta oraz eksportem i usuwaniem danych osobowych w narzędziach WordPressa. Nic nie trafia do zewnętrznych usług.'],
+            'pl' => ['title' => 'Leady w Twojej bazie', 'desc' => 'Ekran "Elektilo" > "Leady" z filtrem quizu, eksportem CSV, powiązaniem z kontem klienta oraz eksportem i usuwaniem danych osobowych w narzędziach WordPressa. Nic nie trafia do zewnętrznych usług.'],
         ],
         [
             'en' => ['title' => 'Quiz statistics', 'desc' => 'Starts, completions, completion rate, drop-off per step, answer distribution, emails left, and clicks and add-to-cart clicks on the result, over 7, 30, 90 or 365 days. Anonymous daily counts only.'],
