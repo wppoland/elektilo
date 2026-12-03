@@ -1,6 +1,6 @@
 === Elektilo - Product Finder Quiz for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, product finder, product quiz, product recommendation, guided selling
+Tags: product finder, product quiz, product recommendation, guided selling, quiz
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
