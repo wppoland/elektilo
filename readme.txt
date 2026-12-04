@@ -131,6 +131,12 @@ Elektilo does not connect to, or send any data to, any external service or third
 
 All data stays inside your WordPress database: the questions, options, results map and settings live in the `finder_settings` option (with `finder_db_version` tracking the schema). When a shopper finishes the quiz, their answers are sent in a same-origin REST request to your site's own `/wp-json/` endpoint, which returns the recommendation; no outbound HTTP request is ever made. The current step and answers are also kept in the page URL and the browser's per-tab session storage so the quiz is resumable. Deleting the plugin removes its options.
 
+== Privacy ==
+
+Elektilo stores its quiz configuration in your WordPress database, keeps a shopper's quiz answers only in the page URL and the browser's sessionStorage, and sends no data off-site.
+
+Full details: [plogins.com/elektilo/privacy/](https://plogins.com/elektilo/privacy/)
+
 == Changelog ==
 
 = 1.2.9 =
