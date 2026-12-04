@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Plogins Finder - Product Finder Quiz for WooCommerce "
 "1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elektilo\n"
-"POT-Creation-Date: 2026-10-28T14:35:15+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:46:49+00:00\n"
 "PO-Revision-Date: 2026-09-23 10:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -388,6 +388,12 @@ msgstr "Postęp kreatora"
 #: templates/finder.php:111
 msgid "Please enable JavaScript to use the product finder."
 msgstr "Włącz JavaScript, aby skorzystać z kreatora doboru produktu."
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:635
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
+msgstr ""
 
 #~ msgid ""
 #~ "One row per answer combination. Click “Generate / refresh combinations” "
