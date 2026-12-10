@@ -4,7 +4,7 @@ Tags: product finder, product quiz, product recommendation, guided selling, quiz
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.2.9
+Stable tag: 1.2.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -138,6 +138,9 @@ Elektilo stores its quiz configuration in your WordPress database, keeps a shopp
 Full details: [plogins.com/elektilo/privacy/](https://plogins.com/elektilo/privacy/)
 
 == Changelog ==
+
+= 1.2.10 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.2.9 =
 * PRO notice (Polish): quotes the PRO menu and block names the way Elektilo Pro's Polish translation shows them ("Quizy", "Quiz Elektilo", "Leady").
