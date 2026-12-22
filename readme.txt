@@ -140,6 +140,7 @@ Full details: [plogins.com/elektilo/privacy/](https://plogins.com/elektilo/priva
 == Changelog ==
 
 = 1.3.0 =
+* Hardening: the quiz reads its settings only from the script island the plugin prints itself, and it calls the REST route only when that route points at this site.
 * The quiz can be placed as a block, "Elektilo quiz", with the same output as the [elektilo] shortcode.
 * Pages built with the block under the plugin's old name keep working: that name is registered too, renders the same quiz and is kept out of the inserter.
 

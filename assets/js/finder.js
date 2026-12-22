@@ -24,7 +24,10 @@
 	}
 
 	function initRoot(root) {
-		var configEl = root.querySelector('[data-finder-config]');
+		// Only the template's own JSON island counts. A bare element with the attribute would do as
+		// well for reading, but wp_kses keeps <script> out of content nobody trusted, so taking the
+		// config from anything else would let whoever can place markup here choose our endpoint.
+		var configEl = root.querySelector('script[type="application/json"][data-finder-config]');
 		if (!configEl) {
 			return;
 		}
@@ -33,6 +36,18 @@
 		try {
 			config = JSON.parse(configEl.textContent || '{}');
 		} catch (e) {
+			return;
+		}
+
+		// The quiz asks its own site and nowhere else: the request carries the REST nonce and the
+		// answer goes straight into the page, so a foreign address would hand both away.
+		var restUrl;
+		try {
+			restUrl = new URL(String(config.restUrl || ''), window.location.href);
+		} catch (e) {
+			return;
+		}
+		if (restUrl.origin !== window.location.origin) {
 			return;
 		}
 
@@ -193,13 +208,14 @@
 			}
 			setResultMessage(t('loading', 'Finding your match…'));
 
-			var url = config.restUrl + (config.restUrl.indexOf('?') === -1 ? '?' : '&') +
-				'answers=' + encodeURIComponent(answers.join(','));
+			var url = new URL(restUrl.href);
+			url.searchParams.set('answers', answers.join(','));
 
-			fetch(url, {
+			fetch(url.href, {
 				method: 'GET',
 				headers: { 'X-WP-Nonce': config.restNonce || '' },
-				credentials: 'same-origin'
+				credentials: 'same-origin',
+				redirect: 'error'
 			})
 				.then(function (r) { return r.ok ? r.json() : Promise.reject(r); })
 				.then(function (data) {
