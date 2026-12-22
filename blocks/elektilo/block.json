@@ -1,0 +1,14 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plogins/elektilo",
+	"title": "Elektilo quiz",
+	"category": "widgets",
+	"icon": "search",
+	"description": "Product finder quiz, the same output as the [elektilo] shortcode. Questions and results are set on the Elektilo settings screen.",
+	"keywords": [ "elektilo", "finder", "quiz" ],
+	"textdomain": "elektilo",
+	"attributes": {},
+	"supports": { "html": false },
+	"editorScript": "file:./editor.js"
+}

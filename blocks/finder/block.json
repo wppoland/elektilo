@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "plogins/finder",
+	"title": "Product Finder (old name)",
+	"category": "widgets",
+	"icon": "search",
+	"description": "The quiz under the name it had before the plugin became Elektilo. Pages that already use it keep working; new pages should use the Elektilo quiz block.",
+	"textdomain": "elektilo",
+	"attributes": {},
+	"supports": { "html": false, "inserter": false },
+	"editorScript": "file:./editor.js"
+}
