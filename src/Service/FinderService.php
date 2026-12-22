@@ -73,6 +73,7 @@ final class FinderService implements HasHooks
     {
         if ($this->engine instanceof ProductFinderEngine) {
             $this->engine->registerHooks();
+            $this->registerBlocks();
 
             return;
         }
@@ -80,6 +81,25 @@ final class FinderService implements HasHooks
         // TODO: storefront-kit < 1.7.0 has no ProductFinderEngine. Bump the
         // wppoland/storefront-kit copy (lib/storefront-kit) to enable the quiz.
         // No hooks are registered until the engine is present.
+    }
+
+    /**
+     * The quiz as a block, so it can be placed without typing a shortcode. Two names are registered:
+     * plogins/elektilo for new content, and plogins/finder, which pages built before the plugin was
+     * renamed still carry. The old one is kept out of the inserter and renders exactly the same.
+     */
+    public function registerBlocks(): void
+    {
+        if (! function_exists('register_block_type')) {
+            return;
+        }
+        $render = fn (): string => $this->engine instanceof ProductFinderEngine ? $this->engine->renderWidget() : '';
+        foreach (['elektilo', 'finder'] as $block) {
+            $dir = FINDER_DIR . 'blocks/' . $block;
+            if (is_file($dir . '/block.json')) {
+                register_block_type($dir, ['render_callback' => $render]);
+            }
+        }
     }
 
     /**
